@@ -109,3 +109,20 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 ## 📜 License
 
 This project is open-source and available under the [MIT License](LICENSE).
+
+<details>
+<summary><b>Click to expand License summary & permissions</b></summary>
+
+<br>
+
+**Under the MIT License, you are free to:**
+- 🟢 **Commercial Use**: Use this project commercially.
+- 🟢 **Modification**: Modify and customize the source code.
+- 🟢 **Distribution**: Distribute original or modified versions.
+- 🟢 **Private Use**: Use and run the code privately.
+
+**Conditions:**
+- ℹ️ Include the original copyright notice and license text in any copy or substantial portion of the software.
+
+For full terms, see the official [LICENSE](LICENSE) file.
+</details>
