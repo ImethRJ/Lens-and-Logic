@@ -1,5 +1,7 @@
 # 📷 Lens & Logic (CameraIQ Sri Lanka)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
 An interactive, modern web application designed to help photographers, videographers, content creators, and beginners understand camera specifications, compare gear, simulate exposure settings in real time, and find the perfect camera available in Sri Lanka.
 
 ---
